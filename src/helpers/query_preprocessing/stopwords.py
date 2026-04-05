@@ -1,0 +1,1 @@
+grammar_words={"is", "the", "are", "for", "what", "a", "an", "in", "of", "to", "and", "or", "it", "this", "that", "was", "with", "on", "at", "by"}
